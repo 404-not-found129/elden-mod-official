@@ -1,0 +1,123 @@
+"""Curated top-10 Elden Ring meta builds (PvE, incl. Shadow of the Erdtree).
+
+Each build carries a stat spread the app can APPLY directly (via the engine's
+stat editor) and a gear checklist you acquire in-game. Stat order:
+[VIG, MIND, END, STR, DEX, INT, FAI, ARC].  Level = sum(stats) - 79.
+
+Gear is a checklist, not auto-granted: the save engine can only bump the
+quantity of items you already own, and force-injecting weapon IDs can corrupt
+a save, so we don't do it.
+"""
+
+BUILDS = [
+    {
+        "name": "Rivers of Blood",
+        "type": "Bleed / Arcane Samurai",
+        "stats": [60, 16, 25, 18, 45, 9, 45, 9],
+        "weapon": "Rivers of Blood (katana)",
+        "ash": "Corpse Piler",
+        "talismans": ["Lord of Blood's Exultation", "Millicent's Prosthesis",
+                      "Rotten Winged Sword Insignia", "Shard of Alexander"],
+        "armor": "White Reed set (light)",
+        "where": "Drops from invader Bloody Finger Okina at Church of Repose (Mountaintops).",
+    },
+    {
+        "name": "Moonveil Spellblade",
+        "type": "Intelligence / Dexterity",
+        "stats": [60, 24, 20, 12, 40, 60, 9, 9],
+        "weapon": "Moonveil (katana)",
+        "ash": "Transient Moonlight",
+        "talismans": ["Graven-Mass Talisman", "Magic Scorpion Charm",
+                      "Radagon Icon", "Shard of Alexander"],
+        "armor": "Azur's Glintstone set (light)",
+        "where": "Drops from the Magma Wyrm at the end of Gael Tunnel (Caelid).",
+    },
+    {
+        "name": "Blasphemous Blade",
+        "type": "Faith greatsword (lifesteal)",
+        "stats": [60, 20, 28, 20, 14, 9, 60, 9],
+        "weapon": "Blasphemous Blade",
+        "ash": "Taker's Flames",
+        "talismans": ["Erdtree's Favor +2", "Flock's Canvas Talisman",
+                      "Faithful's Canvas Talisman", "Shard of Alexander"],
+        "armor": "Any heavy set",
+        "where": "Rewarded for Rykard's remembrance (Volcano Manor) at Enia, Roundtable.",
+    },
+    {
+        "name": "Bloodhound's Fang",
+        "type": "Dexterity / Strength bleed",
+        "stats": [60, 15, 30, 34, 50, 9, 9, 9],
+        "weapon": "Bloodhound's Fang (curved greatsword)",
+        "ash": "Bloodhound's Finesse",
+        "talismans": ["Rotten Winged Sword Insignia", "Millicent's Prosthesis",
+                      "Claw Talisman", "Great-Jar's Arsenal"],
+        "armor": "Medium poise set",
+        "where": "Reward for beating Bloodhound Knight Darriwil, Forlorn Hound Evergaol (Limgrave).",
+    },
+    {
+        "name": "Colossal Strength",
+        "type": "Pure Strength (poise-break)",
+        "stats": [60, 12, 32, 66, 14, 9, 9, 9],
+        "weapon": "Giant-Crusher or Greatsword (colossal)",
+        "ash": "Lion's Claw / Endure",
+        "talismans": ["Great-Jar's Arsenal", "Claw Talisman",
+                      "Axe Talisman", "Dragoncrest Greatshield Talisman"],
+        "armor": "Bull-Goat set (max poise)",
+        "where": "Giant-Crusher on a caravan in the Altus Plateau.",
+    },
+    {
+        "name": "Milady Bleed (DLC)",
+        "type": "Dexterity / Arcane, dual Seppuku",
+        "stats": [60, 15, 25, 14, 55, 9, 9, 45],
+        "weapon": "Milady (light greatsword) w/ Seppuku",
+        "ash": "Seppuku",
+        "talismans": ["Lord of Blood's Exultation", "Rellana's Cameo",
+                      "Rotten Winged Sword Insignia", "Shard of Alexander"],
+        "armor": "Light / medium",
+        "where": "Found early in Gravesite Plain (Shadow of the Erdtree DLC).",
+    },
+    {
+        "name": "Dark Moon Greatsword",
+        "type": "Intelligence caster-melee",
+        "stats": [60, 26, 20, 16, 12, 66, 9, 9],
+        "weapon": "Dark Moon Greatsword",
+        "ash": "Moonlight Greatsword",
+        "talismans": ["Graven-Mass Talisman", "Magic Scorpion Charm",
+                      "Radagon Icon", "Shard of Alexander"],
+        "armor": "Light sorcerer set",
+        "where": "End reward of Ranni's questline (Age of the Stars).",
+    },
+    {
+        "name": "Fingerprint Shield Poke",
+        "type": "Strength tank (turtle poke)",
+        "stats": [60, 20, 40, 60, 14, 9, 9, 9],
+        "weapon": "Fingerprint Stone Shield + thrusting spear",
+        "ash": "Barricade Shield",
+        "talismans": ["Dragoncrest Greatshield Talisman", "Great-Jar's Arsenal",
+                      "Erdtree's Favor +2", "Bull-Goat's Talisman"],
+        "armor": "Bull-Goat set (max poise)",
+        "where": "Fingerprint Shield in Leyndell, Subterranean Shunning-Grounds.",
+    },
+    {
+        "name": "Sword of Night and Flame",
+        "type": "Intelligence / Faith hybrid",
+        "stats": [60, 24, 18, 12, 14, 50, 50, 9],
+        "weapon": "Sword of Night and Flame",
+        "ash": "Night-and-Flame Stance",
+        "talismans": ["Graven-Mass Talisman", "Flock's Canvas Talisman",
+                      "Radagon Icon", "Shard of Alexander"],
+        "armor": "Light hybrid set",
+        "where": "In a chest in Caria Manor (Liurnia).",
+    },
+    {
+        "name": "Mohgwyn's Sacred Spear",
+        "type": "Arcane bleed spear",
+        "stats": [60, 20, 25, 24, 14, 9, 25, 55],
+        "weapon": "Mohgwyn's Sacred Spear",
+        "ash": "Bloodboon Ritual",
+        "talismans": ["Lord of Blood's Exultation", "Rotten Winged Sword Insignia",
+                      "Millicent's Prosthesis", "Shard of Alexander"],
+        "armor": "Medium set",
+        "where": "Rewarded for Mohg, Lord of Blood's remembrance at Enia, Roundtable.",
+    },
+]
